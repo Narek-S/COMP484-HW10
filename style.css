@@ -1,0 +1,194 @@
+
+* {
+    box-sizing: border-box;
+  }
+  
+  body {
+    font-family: 'Segoe UI', sans-serif;
+    margin: 0;
+    background: linear-gradient(to right,#74ebd5, #acb6e5);
+    display: flex;
+    justify-content: center;
+  }
+  
+  main {
+    display:flex;
+    align-items: center;
+    gap: 40px;
+    margin-top: 40px;
+  }
+  
+  header {
+    /*border-bottom: 1px solid black;*/
+    text-align: center;
+    margin-top: 20px;
+  }
+  
+  h1 {
+    font-size: 28px;
+    color: #333;
+
+  }
+  
+  .bold {
+    font-weight: bold;
+  }
+  
+  p {
+    max-width: 600px;
+  }
+  
+  
+  li {
+    margin-bottom: 5px;
+  }
+  
+  footer {
+    padding-top: 25px;
+    border-top: 1px solid black;
+  }
+  
+  footer a {
+    float:left;
+    margin:5px;
+  }
+  
+  .pet-image {
+    height:250px;
+    border-radius: 20px;
+    box-shadow: 0 10px 20px rgba(0,0,0,0.3);
+    transition: transform 0.3s ease;
+  }
+
+  .pet-image:hover {
+  transform: scale(1.05);
+  }
+  
+  .dashboard div {
+    display:block;
+  }
+  
+  .pet-image-container {
+    float:left;
+    padding:10px;
+  }
+  
+  .dashboard {
+    background: white;
+    padding: 25px;
+    border-radius: 15px;
+    box-shadow: 0 10px 25px rgba(0, 0, 0, 2); /*adding shadow style to the box*/
+    width:250px;
+  }
+  
+  .button-container {
+    margin-top:20px;
+    display: flex;
+    flex-wrap: wrap;
+    gap: 10px;
+  }
+  
+  .button-container button {
+   flex: 1 1 45%;
+   padding: 10px;
+   border-radius: 10px;
+   border: none; /*for cleaner look took out border lines*/
+   font-size: 14px;
+   cursor: pointer;
+   background: #4facfe; 
+   color: white;
+   transition: all 0.2s ease;
+  }
+
+  /*Hover and click effect: */
+
+  .button-container button:hover {
+  background: #00c6ff; /*transition to lighter blue*/
+  transform: translateY(-2px);/*move button upward*/
+}
+
+.button-container button:active {
+  transform: scale(0.95);
+}
+
+.message {
+  margin-top: 15px;
+  padding: 10px;
+  background: #fff3cd;
+  border-radius: 10px;
+  font-style: italic;
+  display: none;
+}
+
+
+.pet-image {
+  width: 250px;
+  height: 250px;
+  background-size: contain;
+  background-repeat: no-repeat;
+  background-position: center;
+}
+
+.play-animation {
+  animation: playDog 0.8s steps(8) forwards;/*play animation: "8" photos*/
+
+}
+
+
+/*assigning the images to classes:Play, treat, exercise and sleep*/
+
+@keyframes playDog {
+  0%   { background-image: url("dog/Jump (1).png"); }
+  12%  { background-image: url("dog/Jump (2).png"); }
+  25%  { background-image: url("dog/Jump (3).png"); }
+  37%  { background-image: url("dog/Jump (4).png"); }
+  50%  { background-image: url("dog/Jump (5).png"); }
+  62%  { background-image: url("dog/Jump (4).png"); }
+  75%  { background-image: url("dog/Jump (3).png"); }
+  100% { background-image: url("dog/Jump (2).png"); }
+}
+
+.treat-animation {
+  animation: treatDog 0.8s steps(8) forwards;
+}
+
+@keyframes treatDog {
+  0%   { background-image: url("dog/Idle (1).png"); }
+  12%  { background-image: url("dog/Idle (2).png"); }
+  25%  { background-image: url("dog/Slide (1).png"); }
+  37%  { background-image: url("dog/Slide (2).png"); }
+  50%  { background-image: url("dog/Slide (3).png"); }
+  62%  { background-image: url("dog/Slide (4).png"); }
+  75%  { background-image: url("dog/Idle (1).png"); }
+  100% { background-image: url("dog/Idle (2).png"); }
+}
+
+.exercise-animation{
+  animation: exerciseDog 0.8s steps(8) forwards;
+}
+
+@keyframes exerciseDog {
+  0%   { background-image: url("dog/Run (1).png"); }
+  12%  { background-image: url("dog/Run (2).png"); }
+  25%  { background-image: url("dog/Run (3).png"); }
+  37%  { background-image: url("dog/Run (4).png"); }
+  50%  { background-image: url("dog/Run (5).png"); }
+  62%  { background-image: url("dog/Run (6).png"); }
+  75%  { background-image: url("dog/Run (7).png"); }
+  100% { background-image: url("dog/Run (8).png"); }
+}
+
+.sleep-animation{
+  animation: sleepingDog 0.8 steps(8) forwards;
+}
+
+@keyframes sleepingDog {
+  0%   { background-image: url("dog/Dead (1).png"); }
+  12%  { background-image: url("dog/Dead (2).png"); }
+  25%  { background-image: url("dog/Dead (3).png"); }
+  37%  { background-image: url("dog/Dead (4).png"); }
+  50%  { background-image: url("dog/Dead (5).png"); }
+  62%  { background-image: url("dog/Dead (6).png"); }
+  75%  { background-image: url("dog/Dead (7).png"); }
+  100% { background-image: url("dog/Dead (8).png"); }
+}
